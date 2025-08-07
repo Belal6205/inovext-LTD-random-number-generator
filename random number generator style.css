@@ -1,0 +1,32 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+.input-container {
+    margin-bottom: 20px;
+}
+
+.input-container label {
+    font-size: 1.5em;
+    margin-right: 5px;
+}
+
+.input-container input {
+    font-size: 1.5em;
+    width: 60px;
+    text-align: center;
+    margin-right: 15px;
+}
+
+#rollbutton{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+}
+
+#mylabel{
+    font-size: 3em;
+    display: block;
+    margin-top: 20px;
+}
